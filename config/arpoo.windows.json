@@ -1,0 +1,16 @@
+{
+  "mode": "observe",
+  "interval_seconds": 30,
+  "log_file": "C:\\ProgramData\\ARPOO\\events.jsonl",
+  "thresholds": {
+    "healthy_physical_free_ratio": 0.3,
+    "healthy_commit_headroom_ratio": 0.25,
+    "critical_physical_free_ratio": 0.15,
+    "critical_commit_headroom_ratio": 0.1
+  },
+  "linux": {
+    "allow_swappiness_write": false,
+    "min_swappiness": 10,
+    "max_swappiness": 80
+  }
+}

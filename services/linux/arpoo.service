@@ -1,0 +1,24 @@
+[Unit]
+Description=ARPOO Augmented RAM Paging Orchestrator
+Documentation=https://github.com/burgessisaac995-max/ARPOO
+After=local-fs.target
+ConditionPathExists=/etc/arpoo/config.json
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/opt/arpoo
+Environment=PYTHONPATH=/opt/arpoo/src
+ExecStart=/usr/bin/python3 -m arpoo --config /etc/arpoo/config.json
+Restart=on-failure
+RestartSec=10s
+TimeoutStopSec=30s
+PrivateTmp=true
+ProtectHome=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+ReadWritePaths=/var/log/arpoo /proc/sys/vm/swappiness
+
+[Install]
+WantedBy=multi-user.target
