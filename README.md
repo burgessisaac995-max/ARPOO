@@ -1,6 +1,6 @@
 # ARPOO
 
-**ARPOO** is a cross-platform **Augmented RAM Paging Orchestrator**. It monitors memory and virtual-memory pressure, classifies the current state, records an explainable decision, and can apply a narrowly scoped Linux tuning action only when an administrator explicitly enables it.
+**ARPOO** is a cross-platform **Augmented RAM Paging Orchestrator**. It monitors memory and virtual-memory pressure, classifies the current state, records an explainable decision, and can apply a narrowly scoped Linux tuning action only when an administrator explicitly enables it. (pleze note that this is made by Manus I qwit it long ago so dont cont this one as one of mine I hate ai in cond but love ai in other stuff)
 
 > ARPOO is an **orchestrator**, not a replacement for the Linux or Windows kernel memory manager. Its default mode is observation, and it never changes host configuration unless management is expressly enabled.
 
